@@ -24,7 +24,7 @@ description: Home
     <link rel="stylesheet" href="{{ asset('packages/microweber-css-framework-bootstrap/css/mw-framework.css') }}" type="text/css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@mdi/font@7.4.47/css/materialdesignicons.min.css">
     <link rel="stylesheet" href="{{ template_asset('design-styles/design-vars.css') }}">
-    <link rel="stylesheet" href="{{ template_asset('css/nova.css') }}?v=nova1">
+    <link rel="stylesheet" href="{{ template_asset('css/nova.css') }}?v=nova2">
 </head>
 <body class="Nova">
 
@@ -65,29 +65,29 @@ description: Home
             <section class="nova-hero" style="background-image:url('{{ template_asset('img/hero.jpg') }}')">
                 <div class="nova-hero-overlay"></div>
                 <div class="nova-wrap nova-hero-inner">
-                    <h1>Describe your company</h1>
-                    <p>Describe your company and services with few words and explain why you are the best choice.</p>
-                    <a class="btn nova-btn nova-btn-fill" href="#features">Call to action</a>
+                    <h1>We make brands impossible to ignore</h1>
+                    <p>Nova is a small, sharp studio building brand identities, websites and motion for people with big ideas and no time to waste.</p>
+                    <a class="btn nova-btn nova-btn-fill" href="#features">See our work</a>
                 </div>
             </section>
 
             <section class="nova-section nova-features" id="features">
                 <div class="nova-wrap">
-                    <h2 class="nova-heading">The Feature Title</h2>
+                    <h2 class="nova-heading">What we do, done properly</h2>
                     <div class="row g-4">
                         <div class="col-12 col-md-4 nova-feature">
                             <i class="mdi mdi-account-plus-outline"></i>
-                            <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p>Identity systems with a point of view &mdash; logos, type and colour that actually hold up in the wild.</p>
                             <a class="btn nova-btn nova-btn-outline" href="#features">Learn More</a>
                         </div>
                         <div class="col-12 col-md-4 nova-feature">
                             <i class="mdi mdi-account-star-outline"></i>
-                            <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p>Fast, beautiful websites built to convert, launch on time and be easy to run after we leave.</p>
                             <a class="btn nova-btn nova-btn-outline" href="#features">Learn More</a>
                         </div>
                         <div class="col-12 col-md-4 nova-feature">
                             <i class="mdi mdi-account-outline"></i>
-                            <p>To get started in learning how to observe the stars much better, there are some basic things.</p>
+                            <p>Motion and film that give your launch the energy it deserves, from teaser to full campaign.</p>
                             <a class="btn nova-btn nova-btn-outline" href="#features">Learn More</a>
                         </div>
                     </div>
@@ -98,9 +98,10 @@ description: Home
                 <div class="nova-wrap">
                     <h2 class="nova-heading">Share your story<br>with a video</h2>
                     <p class="nova-sub">Authenticity is key. Share your journey, your passion, and the real reason behind your venture. People connect with genuine stories.</p>
-                    <div class="nova-video-frame ratio ratio-16x9">
-                        <iframe src="https://www.youtube-nocookie.com/embed/1La4QzGeaaQ" title="Share your story with a video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-                    </div>
+                    <a class="nova-video-frame ratio ratio-16x9" href="#blog" style="display:block;border-radius:16px;overflow:hidden;background:#111 center/cover url('{{ template_asset('img/video-poster.jpg') }}');text-decoration:none">
+                        <span style="position:absolute;inset:0;background:rgba(17,17,17,.35)"></span>
+                        <span style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:#f4a261;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.35)"><span style="width:0;height:0;border-style:solid;border-width:15px 0 15px 26px;border-color:transparent transparent transparent #fff;margin-left:6px"></span></span>
+                    </a>
                 </div>
             </section>
 
@@ -108,22 +109,22 @@ description: Home
                 <div class="nova-wrap">
                     <div class="row g-4">
                         <div class="col-12 col-md-4 nova-gallery-card">
-                            <img src="{{ template_asset('img/gallery/g1.jpg') }}" alt="Your Awesome Title">
-                            <h3>Your Awesome Title</h3>
-                            <p>It all begins with an idea. Maybe you want to launch a business. Maybe you want to turn a hobby into something more. Or maybe you have a creative&hellip;</p>
-                            <a class="btn nova-btn nova-btn-fill" href="#features">Make It</a>
+                            <img src="{{ template_asset('img/gallery/g1.jpg') }}" alt="Selected studio work">
+                            <h3>Orbit &mdash; brand identity</h3>
+                            <p>A full rebrand for a fintech startup &mdash; new name, logo system and a voice that finally fit.</p>
+                            <a class="btn nova-btn nova-btn-fill" href="#features">View project</a>
                         </div>
                         <div class="col-12 col-md-4 nova-gallery-card">
-                            <img src="{{ template_asset('img/gallery/g2.jpg') }}" alt="Your Awesome Title">
-                            <h3>Your Awesome Title</h3>
-                            <p>It all begins with an idea. Maybe you want to launch a business. Maybe you want to turn a hobby into something more. Or maybe you have a creative&hellip;</p>
-                            <a class="btn nova-btn nova-btn-fill" href="#features">Make It</a>
+                            <img src="{{ template_asset('img/gallery/g2.jpg') }}" alt="Selected studio work">
+                            <h3>Lumen &mdash; website</h3>
+                            <p>A conversion-focused site for a DTC brand that doubled signups in the first month.</p>
+                            <a class="btn nova-btn nova-btn-fill" href="#features">View project</a>
                         </div>
                         <div class="col-12 col-md-4 nova-gallery-card">
-                            <img src="{{ template_asset('img/gallery/g3.jpg') }}" alt="Your Awesome Title">
-                            <h3>Your Awesome Title</h3>
-                            <p>It all begins with an idea. Maybe you want to launch a business. Maybe you want to turn a hobby into something more. Or maybe you have a creative&hellip;</p>
-                            <a class="btn nova-btn nova-btn-fill" href="#features">Make It</a>
+                            <img src="{{ template_asset('img/gallery/g3.jpg') }}" alt="Selected studio work">
+                            <h3>Pulse &mdash; launch film</h3>
+                            <p>A 60-second launch film that racked up a million views in its first week.</p>
+                            <a class="btn nova-btn nova-btn-fill" href="#features">View project</a>
                         </div>
                     </div>
                 </div>
@@ -132,27 +133,47 @@ description: Home
             <section class="nova-section nova-story">
                 <div class="nova-wrap nova-narrow">
                     <i class="mdi mdi-anchor nova-story-icon"></i>
-                    <h2 class="nova-heading">Your Story Should Evolve Over Time</h2>
-                    <p class="nova-sub">Update your audience on new developments and how you&rsquo;re overcoming challenges.</p>
+                    <h2 class="nova-heading">A studio, not a factory</h2>
+                    <p class="nova-sub">We take on a handful of projects at a time so every one gets our best thinking &mdash; senior people, start to finish, no handoffs to a junior team.</p>
                 </div>
             </section>
 
             <section class="nova-section nova-blog" id="blog">
                 <div class="nova-wrap">
-                    <module type="posts" data-category="0" template="grid" limit="3" />
+                    <h2 class="nova-heading">From the journal</h2>
+                    <div class="row g-4">
+                        <div class="col-12 col-md-4 nova-gallery-card">
+                            <img src="{{ template_asset('img/gallery/j1.jpg') }}" alt="Design process notes">
+                            <h3>Branding is a decision, not a logo</h3>
+                            <p>Why the hardest part of a rebrand happens long before anyone opens a design tool.</p>
+                            <a class="btn nova-btn nova-btn-outline" href="#blog">Read more</a>
+                        </div>
+                        <div class="col-12 col-md-4 nova-gallery-card">
+                            <img src="{{ template_asset('img/gallery/j2.jpg') }}" alt="Studio workspace">
+                            <h3>Five sites, one week, zero drama</h3>
+                            <p>How we ship fast without cutting the corners that actually matter.</p>
+                            <a class="btn nova-btn nova-btn-outline" href="#blog">Read more</a>
+                        </div>
+                        <div class="col-12 col-md-4 nova-gallery-card">
+                            <img src="{{ template_asset('img/gallery/j3.jpg') }}" alt="Colour samples on a desk">
+                            <h3>The colour talk nobody asks for</h3>
+                            <p>A short, opinionated guide to picking a palette your brand won't outgrow.</p>
+                            <a class="btn nova-btn nova-btn-outline" href="#blog">Read more</a>
+                        </div>
+                    </div>
                 </div>
             </section>
 
             <section class="nova-section nova-testimonials">
                 <div class="nova-wrap nova-narrow">
-                    <h2 class="nova-heading">Pictures In The Sky</h2>
-                    <p class="nova-sub">The $79 iWork &rsquo;08 appears to be a good deal for anyone needing an affordable office suite for the Mac. Apple has finally added a spreadsheet application.</p>
+                    <h2 class="nova-heading">Kind words from good people</h2>
+                    <p class="nova-sub">We&rsquo;d rather let the work &mdash; and the people we did it with &mdash; speak for us.</p>
                     <figure class="nova-testimonial">
                         <img class="nova-avatar" src="{{ template_asset('img/gallery/g4.jpg') }}" alt="Hattie Nelson">
-                        <blockquote>There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don&rsquo;t look even slightly believable.</blockquote>
+                        <blockquote>Nova rebranded us in six weeks and it changed how the whole market sees us. Sharp, fast and genuinely lovely to work with.</blockquote>
                         <figcaption>
                             <strong>Hattie Nelson</strong>
-                            <span>Example Inc. &middot; Game Designer</span>
+                            <span>CMO &middot; Northwind</span>
                         </figcaption>
                     </figure>
                     <div class="nova-dots" aria-hidden="true">
@@ -168,8 +189,8 @@ description: Home
         <div class="nova-wrap">
             <div class="row g-4 nova-footer-top">
                 <div class="col-12 col-md-4 edit" rel="global" field="nova_footer_about">
-                    <h4>Website Builder and CMS</h4>
-                    <p>Microweber is a website builder and content management system of new generation.</p>
+                    <h4>Nova Studio</h4>
+                    <p>A small creative studio for brands with big ideas &mdash; identity, web and motion under one roof.</p>
                     <nav class="nova-footer-nav" aria-label="Footer">
                         <a href="{{ site_url() }}">Home</a>
                         <a href="#blog">Blog</a>
