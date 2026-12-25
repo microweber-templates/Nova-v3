@@ -1,0 +1,11 @@
+{
+    "name": "Nova",
+    "alias": "nova",
+    "description": "Nova \u2014 a faithful standalone child of the Base template.",
+    "keywords": [],
+    "priority": 100,
+    "providers": [
+        "Templates\\Nova\\Providers\\NovaTemplateServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,24 @@
+{
+    "name": "microweber-template/nova",
+    "description": "Nova — a faithful standalone child of the Base template.",
+    "type": "microweber-template",
+    "authors": [
+        {
+            "name": "Microweber Team",
+            "email": "info@microweber.com"
+        }
+    ],
+    "keywords": [
+        "website",
+        "cms",
+        "template",
+        "nova",
+        "child",
+        "base"
+    ],
+    "extra": {
+        "preview_url": "https://nova.sites.microweber.page/",
+        "target-dir": "Nova"
+    },
+    "license": "MIT"
+}

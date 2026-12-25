@@ -1,0 +1,277 @@
+/* =============================================================================
+   Nova template - identity stylesheet (standalone Base child).
+   Ported from the legacy Big-based Nova demo. All rules are scoped under
+   body.Nova so they never leak into Base or sibling templates. Grid classes
+   (row / col-*) are provided by mw-framework.css, linked before this file.
+   Palette + fonts come from design-styles/design-vars.css.
+   ============================================================================= */
+
+body.Nova {
+    margin: 0;
+    font-family: var(--mw-font-family-sans-serif, Jost, sans-serif);
+    color: #212529;
+    background: #ffffff;
+    -webkit-font-smoothing: antialiased;
+}
+
+body.Nova img { max-width: 100%; }
+body.Nova a { color: inherit; text-decoration: none; }
+body.Nova h1, body.Nova h2, body.Nova h3, body.Nova h4 { font-weight: 600; color: #212529; }
+
+body.Nova .nova-wrap {
+    width: min(1200px, calc(100% - 40px));
+    margin-inline: auto;
+}
+
+body.Nova .nova-narrow {
+    max-width: 760px;
+    text-align: center;
+}
+
+/* ---- Buttons (pill, orange) --------------------------------------------- */
+body.Nova .nova-btn {
+    display: inline-block;
+    border-radius: var(--mw-btn-border-radius, 33px);
+    border: var(--mw-btn-border-size, 2px) solid var(--mw-btn-border-color, #f4a261);
+    padding: var(--mw-btn-padding-block, 14px) var(--mw-btn-padding-inline, 30px);
+    font-size: var(--mw-btn-font-size, 16px);
+    line-height: 1;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color .18s ease, color .18s ease, border-color .18s ease;
+}
+body.Nova .nova-btn-fill {
+    background: var(--mw-btn-background-color, #f4a261);
+    color: var(--mw-btn-text-color, #fff);
+}
+body.Nova .nova-btn-fill:hover {
+    background: var(--mw-btn-background-hover-color, #e76f51);
+    border-color: var(--mw-btn-background-hover-color, #e76f51);
+    color: #fff;
+}
+body.Nova .nova-btn-outline {
+    background: transparent;
+    color: var(--mw-btn-outline-text-color, #f4a261);
+    border-color: var(--mw-btn-outline-border-color, #f4a261);
+}
+body.Nova .nova-btn-outline:hover {
+    background: var(--mw-btn-outline-background-hover-color, #f4a261);
+    color: var(--mw-btn-outline-text-hover-color, #fff);
+}
+
+/* ---- Header ------------------------------------------------------------- */
+body.Nova .nova-header { position: sticky; top: 0; z-index: 50; }
+
+body.Nova .nova-topbar {
+    background: var(--mw-top-header-background-color, #000);
+    color: #fff;
+    font-size: 14px;
+}
+body.Nova .nova-topbar .nova-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 44px;
+}
+body.Nova .nova-top-phone { color: #fff; }
+body.Nova .nova-top-phone:hover,
+body.Nova .nova-top-social a:hover { color: var(--mw-top-header-primary-color, #f4a261); }
+body.Nova .nova-top-social { display: flex; gap: 16px; font-size: 16px; }
+body.Nova .nova-top-social a { color: #fff; }
+
+body.Nova .nova-navbar {
+    background: var(--mw-header-background-color, #fff);
+    border-bottom: 1px solid #eee;
+}
+body.Nova .nova-navbar .nova-wrap {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    min-height: 72px;
+}
+body.Nova .nova-brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; }
+body.Nova .nova-brand-mark {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 38px; height: 38px; border-radius: 6px;
+    background: var(--mw-primary-color, #f4a261); color: #fff; font-size: 22px; font-weight: 700;
+}
+body.Nova .nova-brand-text { font-size: 22px; letter-spacing: 1px; color: #212529; }
+
+body.Nova .nova-nav {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+}
+body.Nova .nova-nav ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+body.Nova .nova-nav ul ul { display: none; }
+body.Nova .nova-nav a {
+    color: var(--mw-header-link-color, #212529);
+    font-size: 16px;
+    padding: 8px 0;
+}
+body.Nova .nova-nav a:hover { color: var(--mw-header-link-hover-color, #f4a261); }
+body.Nova .nova-nav-cta { white-space: nowrap; }
+
+body.Nova .nova-nav-toggle {
+    display: none;
+    margin-left: auto;
+    background: transparent; border: 0; cursor: pointer;
+    width: 44px; height: 44px; flex-direction: column; gap: 5px; align-items: center; justify-content: center;
+}
+body.Nova .nova-nav-toggle span { display: block; width: 24px; height: 2px; background: #212529; }
+
+/* ---- Hero --------------------------------------------------------------- */
+body.Nova .nova-hero {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    color: #fff;
+    text-align: center;
+}
+body.Nova .nova-hero-overlay {
+    position: absolute; inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.55));
+}
+body.Nova .nova-hero-inner {
+    position: relative;
+    padding: 120px 0;
+    display: flex; flex-direction: column; align-items: center; gap: 22px;
+}
+body.Nova .nova-hero-inner h1 {
+    color: #fff;
+    font-size: clamp(34px, 5vw, var(--mw-heading-one, 64px));
+    margin: 0;
+    font-weight: 600;
+}
+body.Nova .nova-hero-inner p { max-width: 620px; margin: 0; font-size: 17px; }
+
+/* ---- Generic section ---------------------------------------------------- */
+body.Nova .nova-section { padding: 72px 0; }
+body.Nova .nova-heading {
+    text-align: center;
+    font-size: clamp(28px, 4vw, var(--mw-heading-two, 52px));
+    margin: 0 0 18px;
+}
+body.Nova .nova-sub {
+    text-align: center;
+    color: #555;
+    margin: 0 auto 36px;
+    max-width: 680px;
+    font-size: 17px;
+}
+
+/* ---- Features ----------------------------------------------------------- */
+body.Nova .nova-features .nova-feature { text-align: center; padding: 10px 18px; }
+body.Nova .nova-features .nova-feature i {
+    font-size: 48px;
+    color: var(--mw-primary-color, #f4a261);
+    display: block;
+    margin-bottom: 18px;
+}
+body.Nova .nova-features .nova-feature p { color: #555; margin-bottom: 22px; }
+
+/* ---- Video -------------------------------------------------------------- */
+body.Nova .nova-video-frame {
+    max-width: 820px;
+    margin: 8px auto 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(0,0,0,.12);
+}
+
+/* ---- Gallery ------------------------------------------------------------ */
+body.Nova .nova-gallery-card img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 18px;
+}
+body.Nova .nova-gallery-card h3 { font-size: 20px; margin: 0 0 10px; }
+body.Nova .nova-gallery-card p { color: #555; margin-bottom: 20px; }
+
+/* ---- Story / anchor ----------------------------------------------------- */
+body.Nova .nova-story { text-align: center; }
+body.Nova .nova-story-icon {
+    font-size: 44px;
+    color: #212529;
+    display: block;
+    margin-bottom: 26px;
+}
+
+/* ---- Blog (posts module) ------------------------------------------------ */
+body.Nova .nova-blog .mw-module-posts img,
+body.Nova .nova-blog img {
+    border-radius: 4px;
+}
+
+/* ---- Testimonials ------------------------------------------------------- */
+body.Nova .nova-testimonial { margin: 10px auto 0; max-width: 640px; }
+body.Nova .nova-avatar {
+    width: 92px; height: 92px; border-radius: 50%;
+    object-fit: cover; margin: 0 auto 22px; display: block;
+}
+body.Nova .nova-testimonial blockquote {
+    margin: 0 0 18px; color: #555; font-size: 16px; line-height: 1.7;
+}
+body.Nova .nova-testimonial figcaption strong { display: block; font-size: 18px; }
+body.Nova .nova-testimonial figcaption span { color: #888; font-size: 14px; }
+body.Nova .nova-dots { display: flex; gap: 10px; justify-content: center; margin-top: 26px; }
+body.Nova .nova-dots span {
+    width: 10px; height: 10px; border-radius: 50%;
+    background: #d6d6d6; display: inline-block;
+}
+body.Nova .nova-dots span.is-active { background: var(--mw-primary-color, #f4a261); }
+
+/* ---- Footer ------------------------------------------------------------- */
+body.Nova .nova-footer {
+    background: var(--mw-footer-background-color, #fff);
+    border-top: 1px solid #eee;
+    padding: 64px 0 28px;
+    color: var(--mw-footer-text-color, #000);
+}
+body.Nova .nova-footer h4 { font-size: 16px; margin: 0 0 8px; }
+body.Nova .nova-footer p { margin: 0 0 16px; color: #555; }
+body.Nova .nova-footer-nav { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 8px; }
+body.Nova .nova-footer-nav a { color: var(--mw-footer-link-color, #212529); }
+body.Nova .nova-footer-nav a:hover { color: var(--mw-footer-hover-link-color, #f4a261); }
+body.Nova .nova-footer-social { display: flex; gap: 14px; font-size: 20px; }
+body.Nova .nova-footer-social a { color: var(--mw-footer-primary-color, #f4a261); }
+body.Nova .nova-footer-bottom {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between;
+    border-top: 1px solid #eee; margin-top: 36px; padding-top: 22px;
+    color: #888; font-size: 14px;
+}
+body.Nova .nova-footer-bottom p { margin: 0; color: #888; }
+
+/* ---- Back to top -------------------------------------------------------- */
+body.Nova .nova-to-top {
+    position: fixed; right: 22px; bottom: 22px; z-index: 40;
+    width: 46px; height: 46px; padding: 0; border-radius: 50%;
+    display: none; align-items: center; justify-content: center;
+}
+body.Nova .nova-to-top.show { display: inline-flex; }
+
+/* ---- Responsive --------------------------------------------------------- */
+@media (max-width: 860px) {
+    body.Nova .nova-nav-toggle { display: flex; }
+    body.Nova .nova-nav-cta { display: none; }
+    body.Nova .nova-nav {
+        position: absolute; left: 0; right: 0; top: 100%;
+        background: #fff; border-bottom: 1px solid #eee;
+        margin: 0; padding: 0; max-height: 0; overflow: hidden;
+        transition: max-height .25s ease;
+    }
+    body.Nova .nova-nav.open { max-height: 70vh; overflow: auto; }
+    body.Nova .nova-nav ul { flex-direction: column; gap: 0; padding: 8px 20px; }
+    body.Nova .nova-nav a { display: block; padding: 12px 0; }
+    body.Nova .nova-navbar .nova-wrap { position: relative; }
+    body.Nova .nova-hero-inner { padding: 80px 0; }
+    body.Nova .nova-section { padding: 52px 0; }
+}
